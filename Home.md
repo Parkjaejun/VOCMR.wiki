@@ -37,10 +37,12 @@ All the 3D models are placed in the real world position using Azure Anchor.
 <br> Run the animation of the situation when select a time (Like YouTube)
 
 ## 3. Advantages
+1. **Overcome limits of time and space**
+<br>For example, case happened in Jeju-Island can be analyzed and commanded from seoul without going to the crime scene.<br>
+Through this, the crime scene can be preserved without being messed up, which is an important part in investigation.
 
+2. **Efficiency of Delivery**
+<br>Big crime cases such as murder needs a vast amount of people or can be transited to a higher level group. In this case, without a lot of people going to the crime scene, they can share the scene through holo lens via TV or tablets.
 
-
-
-
-
-
+3. **Documentation of records**
+<br>Most of the crimes are recorded as document files with pictures. These data can be saved as MR data which can be used and make development in scientific investigation
