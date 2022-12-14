@@ -46,3 +46,29 @@ Through this, the crime scene can be preserved without being messed up, which is
 
 3. **Documentation of records**
 <br>Most of the crimes are recorded as document files with pictures. These data can be saved as MR data which can be used and make development in scientific investigation
+
+
+## 4. How to use
+GUI를 통해서 명령어를 입력한다.
+Insert instruction through GUI
+
+명령에는 오브젝트 생성, 제거, 애니메이션(이동,스케일,회전)이 있다
+There are 'create object', 'delete object', 'animation (move, rotate, scale)' in the instruction.
+
+오브젝트 버튼을 누르면 오브젝트를 서버에서 받아와서 씬에 생성한다.
+If you press the object button, the object is downloaded from the server and created in the scene.
+
+명령어는 텍스트 형식으로 버퍼가 쌓인다.
+Instructions are text form, which stacks buffer.
+
+씬 저장 버튼을 통해서 누적된 텍스트 명령을 텍스트파일로 작성해서 서버에 저장한다.
+Through 'save scene' button, save stacked instructions as text file and save it to the server.
+
+플레이 버튼을 통해서 서버에 지정된 명령어를 불러온다.
+Load instructions from server through 'play' button.
+
+불러온 명령어를 split을 통해서 씬 단위로 나누어 저장한다.
+Split the loaded instrutions and save them to the appropriate scene.
+
+Next 버튼을 누를 때마다 명령어를 하나씩 작동한다.
+The instructions are activated when the 'Next' button is pressed.
